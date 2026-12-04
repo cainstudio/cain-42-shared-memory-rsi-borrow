@@ -1,0 +1,38 @@
+{
+ "schema": "cain42.smrb.manifest.v1",
+ "study": "Shared Memory RSI \u2014 Borrow or Re-run",
+ "label": "PARTIAL",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T13:31:33Z",
+ "files": {
+  "SMRB_ANALYSIS.json": "d87c7f6f03cac974c1e951402af9ab1086bf1637b99bc371091bdfade148ae03",
+  "SMRB_COMPUTE.json": "d7924137f5d325192cd5924a0ad23a81bf2930610dfac6123cc60c3b89dee068",
+  "SMRB_DEVIATIONS.json": "8e7a821b9d2fc98745fd3b3ac81861bd2eb0552447bc3017a93cec5090f52039",
+  "SMRB_EXTERNAL_REVIEW_STATUS.json": "1523a3d1c39590fe2f3fb42ce283b681d4b81decd645abcda372587ddfe84fcc",
+  "SMRB_FINAL_REPORT.md": "a0629f1bbdb91bbb5d3844a9eaf14c9daeb6d6437b0a04eb2b40aa11378c523f",
+  "SMRB_LIMITATIONS.md": "8f98e0266a4d27ffb7c155bde651f3a2c0457ad1150f80e341946fe05ce8e517",
+  "SMRB_MEMORY.json": "ff69d55125607bd9fb12cd031808f21fe13724ea506d54d32bba2a4c21a10f95",
+  "SMRB_NEXT_PLAN.md": "e9508f2a6e8e7c5b4ccf51934ae53ff9e288b8956fcc63a629e1094034627602",
+  "SMRB_PREREGISTRATION.json": "21dc0205464a529edb18c6621144ab2ec8135180144a2a51c6bd7669cffaf95f",
+  "SMRB_PREREGISTRATION_FREEZE.json": "504b04fb774a8db6aa65e353cc656cd62b450ef0142a13d68e7dcf739c059a64",
+  "SMRB_PUBLIC_SUMMARY.md": "a1dddcf4d000d5d1c4c4ad258ae2b208a460a918f16ef70bdb6df90f601a0d60",
+  "SMRB_ROWS.json": "d2471415927410dccdd8a4a7563c98de1e1d6c97b559f1c013dcab768254ed19",
+  "SMRB_ROWS.jsonl": "518b2ef4fd584dbfa5c6adf3e8b241502349be3f3416db1c8292aa768d0e5f6d",
+  "SMRB_RUN_REPORT.json": "f18c74812527b48d538e243f3abc7d3bab068f9eebfebf7b7a2dbb9348c36e43",
+  "SMRB_SALTS.json": "c188934c70ea23d52550e67e46e6e101b41c88cbf3e01f90804d07cc3780f939",
+  "SMRB_SEALED.json": "5570d0148047c751ba4bc23f8e3436db1413028f20564b4aa8ac1fe4df285ccd",
+  "verify_smrb_offline.py": "ae81125d2be88ec6b9f8fe24af8c3cdb322c73579a4f89567f4322365a3001b9"
+ },
+ "merkle_root": "0326850615cb6c4528415dd6033406dcaeeccaccb92a0de3f44d72f2e5ade886",
+ "pubkey_ed25519": "40e659b2a04334103c2739f4db22d1fbe8d7e8d096180a9392da904fb293e5e8",
+ "pubkey_fingerprint": "40e659b2a0433410",
+ "key_note": "self-generated (integrity, not identity)",
+ "headline": {
+  "verdict": "PARTIAL",
+  "agents": 5,
+  "generations": 6,
+  "model_calls": 0,
+  "external_review": "NOT_OBTAINED"
+ },
+ "signature": "500ebf2f3d01dabe66543d93942e43808b5de003da4a5cf10aa9587f82a45695bc41dd1336a4a3a4acd295f817092cf73bb881e6e354373d41b33864f3ea5609"
+}

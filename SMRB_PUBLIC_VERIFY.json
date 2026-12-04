@@ -1,0 +1,76 @@
+{
+ "schema": "cain42.smrb.public.v1",
+ "checks": 17,
+ "passed": 17,
+ "all_pass": true,
+ "results": [
+  {
+   "check": "cainstudio page",
+   "ok": true
+  },
+  {
+   "check": "cainstudio snapshot",
+   "ok": true
+  },
+  {
+   "check": "cainstudio block",
+   "ok": true
+  },
+  {
+   "check": "cainstudio order",
+   "ok": true
+  },
+  {
+   "check": "mcpgate page",
+   "ok": true
+  },
+  {
+   "check": "mcpgate snapshot",
+   "ok": true
+  },
+  {
+   "check": "mcpgate block",
+   "ok": true
+  },
+  {
+   "check": "mcpgate order",
+   "ok": true
+  },
+  {
+   "check": "clawx page",
+   "ok": true
+  },
+  {
+   "check": "clawx snapshot",
+   "ok": true
+  },
+  {
+   "check": "clawx block",
+   "ok": true
+  },
+  {
+   "check": "clawx order",
+   "ok": true
+  },
+  {
+   "check": "huggingface page",
+   "ok": true
+  },
+  {
+   "check": "huggingface snapshot",
+   "ok": true
+  },
+  {
+   "check": "huggingface block",
+   "ok": true
+  },
+  {
+   "check": "claim C-SMRB",
+   "ok": true
+  },
+  {
+   "check": "bundle report",
+   "ok": true
+  }
+ ]
+}

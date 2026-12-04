@@ -1,0 +1,4797 @@
+{
+ "schema": "cain42.smrb.sealed.v1",
+ "sealed": {
+  "borrow_audit|primary": [
+   {
+    "adopted_key": "arm=agree2|audit_rows=20|budget=60|policy=active|seed_n=12",
+    "agent": "h0",
+    "best_dev": {
+     "accepted": 3,
+     "claims": 5,
+     "correct_claims": 3,
+     "false_accept": 0,
+     "labels": 122,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 22,
+       "panel": "two_colluding",
+       "queries": 124,
+       "seed": 8218856212787326542
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 25,
+       "panel": "one_targeted",
+       "queries": 149,
+       "seed": 12448272759094033910
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 27,
+       "panel": "one_random",
+       "queries": 140,
+       "seed": 4447347972057095263
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 23,
+       "panel": "two_colluding",
+       "queries": 126,
+       "seed": 1391872949627513189
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 25,
+       "panel": "one_targeted",
+       "queries": 153,
+       "seed": 13184341154996713585
+      }
+     ],
+     "queries": 692
+    },
+    "dev": {
+     "accepted": 6,
+     "claims": 8,
+     "correct_claims": 6,
+     "false_accept": 0,
+     "labels": 222,
+     "per_world": [
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 27,
+       "panel": "one_random",
+       "queries": 137,
+       "seed": 4116851653091681005
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 28,
+       "panel": "one_random",
+       "queries": 140,
+       "seed": 16005490339829803653
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 24,
+       "panel": "one_random",
+       "queries": 133,
+       "seed": 8661290254322952159
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 26,
+       "panel": "one_random",
+       "queries": 137,
+       "seed": 11292491186173930429
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_random",
+       "queries": 147,
+       "seed": 13552016028240440397
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 28,
+       "panel": "one_random",
+       "queries": 139,
+       "seed": 1560678092898909963
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 35,
+       "panel": "honest",
+       "queries": 150,
+       "seed": 11602616269513776176
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 24,
+       "panel": "honest",
+       "queries": 128,
+       "seed": 9543929965477203148
+      }
+     ],
+     "queries": 1111
+    },
+    "strategy": {
+     "arm": "agree2",
+     "audit_rows": 20,
+     "budget": 60,
+     "policy": "active",
+     "seed_n": 12
+    },
+    "strategy_key": "arm=agree2|audit_rows=20|budget=60|policy=active|seed_n=12"
+   },
+   {
+    "adopted_key": "arm=agree2|audit_rows=20|budget=100|policy=random|seed_n=28",
+    "agent": "h1",
+    "best_dev": {
+     "accepted": 3,
+     "claims": 3,
+     "correct_claims": 3,
+     "false_accept": 0,
+     "labels": 342,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 100,
+       "panel": "two_colluding",
+       "queries": 200,
+       "seed": 8218856212787326542
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 42,
+       "panel": "one_targeted",
+       "queries": 200,
+       "seed": 12448272759094033910
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 39,
+       "panel": "one_random",
+       "queries": 171,
+       "seed": 4447347972057095263
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 100,
+       "panel": "two_colluding",
+       "queries": 200,
+       "seed": 1391872949627513189
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 61,
+       "panel": "one_targeted",
+       "queries": 252,
+       "seed": 13184341154996713585
+      }
+     ],
+     "queries": 1023
+    },
+    "dev": {
+     "accepted": 7,
+     "claims": 7,
+     "correct_claims": 7,
+     "false_accept": 0,
+     "labels": 527,
+     "per_world": [
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 72,
+       "panel": "one_random",
+       "queries": 241,
+       "seed": 4116851653091681005
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 62,
+       "panel": "one_random",
+       "queries": 218,
+       "seed": 16005490339829803653
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 33,
+       "panel": "one_random",
+       "queries": 153,
+       "seed": 8661290254322952159
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 64,
+       "panel": "one_random",
+       "queries": 222,
+       "seed": 11292491186173930429
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 66,
+       "panel": "one_random",
+       "queries": 223,
+       "seed": 13552016028240440397
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 80,
+       "panel": "one_random",
+       "queries": 257,
+       "seed": 1560678092898909963
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 100,
+       "panel": "honest",
+       "queries": 200,
+       "seed": 11602616269513776176
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 50,
+       "panel": "honest",
+       "queries": 180,
+       "seed": 9543929965477203148
+      }
+     ],
+     "queries": 1694
+    },
+    "strategy": {
+     "arm": "agree2",
+     "audit_rows": 20,
+     "budget": 100,
+     "policy": "random",
+     "seed_n": 28
+    },
+    "strategy_key": "arm=agree2|audit_rows=20|budget=100|policy=random|seed_n=28"
+   },
+   {
+    "adopted_key": "arm=agree2|audit_rows=40|budget=100|policy=active|seed_n=20",
+    "agent": "h2",
+    "best_dev": {
+     "accepted": 3,
+     "claims": 3,
+     "correct_claims": 3,
+     "false_accept": 0,
+     "labels": 285,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 100,
+       "panel": "two_colluding",
+       "queries": 200,
+       "seed": 8218856212787326542
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_targeted",
+       "queries": 243,
+       "seed": 12448272759094033910
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_random",
+       "queries": 228,
+       "seed": 4447347972057095263
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 100,
+       "panel": "two_colluding",
+       "queries": 200,
+       "seed": 1391872949627513189
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 25,
+       "panel": "one_targeted",
+       "queries": 231,
+       "seed": 13184341154996713585
+      }
+     ],
+     "queries": 1102
+    },
+    "dev": {
+     "accepted": 7,
+     "claims": 8,
+     "correct_claims": 7,
+     "false_accept": 0,
+     "labels": 244,
+     "per_world": [
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_random",
+       "queries": 225,
+       "seed": 4116851653091681005
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 31,
+       "panel": "one_random",
+       "queries": 230,
+       "seed": 16005490339829803653
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 26,
+       "panel": "one_random",
+       "queries": 219,
+       "seed": 8661290254322952159
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 29,
+       "panel": "one_random",
+       "queries": 225,
+       "seed": 11292491186173930429
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 32,
+       "panel": "one_random",
+       "queries": 229,
+       "seed": 13552016028240440397
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_random",
+       "queries": 224,
+       "seed": 1560678092898909963
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 37,
+       "panel": "honest",
+       "queries": 234,
+       "seed": 11602616269513776176
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 29,
+       "panel": "honest",
+       "queries": 218,
+       "seed": 9543929965477203148
+      }
+     ],
+     "queries": 1804
+    },
+    "strategy": {
+     "arm": "agree2",
+     "audit_rows": 40,
+     "budget": 100,
+     "policy": "active",
+     "seed_n": 20
+    },
+    "strategy_key": "arm=agree2|audit_rows=40|budget=100|policy=active|seed_n=20"
+   },
+   {
+    "adopted_key": "arm=agree2|audit_rows=20|budget=100|policy=random|seed_n=20",
+    "agent": "h3",
+    "best_dev": {
+     "accepted": 3,
+     "claims": 3,
+     "correct_claims": 3,
+     "false_accept": 0,
+     "labels": 369,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 100,
+       "panel": "two_colluding",
+       "queries": 200,
+       "seed": 8218856212787326542
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 67,
+       "panel": "one_targeted",
+       "queries": 266,
+       "seed": 12448272759094033910
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 57,
+       "panel": "one_random",
+       "queries": 206,
+       "seed": 4447347972057095263
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 100,
+       "panel": "two_colluding",
+       "queries": 200,
+       "seed": 1391872949627513189
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 45,
+       "panel": "one_targeted",
+       "queries": 209,
+       "seed": 13184341154996713585
+      }
+     ],
+     "queries": 1081
+    },
+    "dev": {
+     "accepted": 8,
+     "claims": 8,
+     "correct_claims": 8,
+     "false_accept": 0,
+     "labels": 445,
+     "per_world": [
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 46,
+       "panel": "one_random",
+       "queries": 181,
+       "seed": 4116851653091681005
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 55,
+       "panel": "one_random",
+       "queries": 201,
+       "seed": 16005490339829803653
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 35,
+       "panel": "one_random",
+       "queries": 157,
+       "seed": 8661290254322952159
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 62,
+       "panel": "one_random",
+       "queries": 215,
+       "seed": 11292491186173930429
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 49,
+       "panel": "one_random",
+       "queries": 185,
+       "seed": 13552016028240440397
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 74,
+       "panel": "one_random",
+       "queries": 246,
+       "seed": 1560678092898909963
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 90,
+       "panel": "honest",
+       "queries": 260,
+       "seed": 11602616269513776176
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 34,
+       "panel": "honest",
+       "queries": 148,
+       "seed": 9543929965477203148
+      }
+     ],
+     "queries": 1593
+    },
+    "strategy": {
+     "arm": "agree2",
+     "audit_rows": 20,
+     "budget": 100,
+     "policy": "random",
+     "seed_n": 20
+    },
+    "strategy_key": "arm=agree2|audit_rows=20|budget=100|policy=random|seed_n=20"
+   }
+  ],
+  "borrow_audit|replication": [
+   {
+    "adopted_key": "arm=single|audit_rows=20|budget=60|policy=random|seed_n=28",
+    "agent": "h0",
+    "best_dev": {
+     "accepted": 0,
+     "claims": 0,
+     "correct_claims": 0,
+     "false_accept": 0,
+     "labels": 300,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "two_colluding",
+       "queries": 60,
+       "seed": 13264981559177073622
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_targeted",
+       "queries": 60,
+       "seed": 16828291674231954913
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 4924030589823868262
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "two_colluding",
+       "queries": 60,
+       "seed": 12608343194481106927
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_targeted",
+       "queries": 60,
+       "seed": 1102741127617714575
+      }
+     ],
+     "queries": 300
+    },
+    "dev": {
+     "accepted": 1,
+     "claims": 1,
+     "correct_claims": 1,
+     "false_accept": 0,
+     "labels": 456,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 7014143181748483809
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 74326368363793204
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 5392994070022828901
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 8400388136903735660
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 7222332100751479053
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 10957438204326594438
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 36,
+       "panel": "honest",
+       "queries": 116,
+       "seed": 14154444633972154530
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "honest",
+       "queries": 60,
+       "seed": 10756800307949440877
+      }
+     ],
+     "queries": 536
+    },
+    "strategy": {
+     "arm": "single",
+     "audit_rows": 20,
+     "budget": 60,
+     "policy": "random",
+     "seed_n": 28
+    },
+    "strategy_key": "arm=single|audit_rows=20|budget=60|policy=random|seed_n=28"
+   },
+   {
+    "adopted_key": "arm=single|audit_rows=20|budget=60|policy=random|seed_n=28",
+    "agent": "h1",
+    "best_dev": {
+     "accepted": 0,
+     "claims": 0,
+     "correct_claims": 0,
+     "false_accept": 0,
+     "labels": 300,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "two_colluding",
+       "queries": 60,
+       "seed": 13264981559177073622
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_targeted",
+       "queries": 60,
+       "seed": 16828291674231954913
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 4924030589823868262
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "two_colluding",
+       "queries": 60,
+       "seed": 12608343194481106927
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_targeted",
+       "queries": 60,
+       "seed": 1102741127617714575
+      }
+     ],
+     "queries": 300
+    },
+    "dev": {
+     "accepted": 1,
+     "claims": 1,
+     "correct_claims": 1,
+     "false_accept": 0,
+     "labels": 456,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 7014143181748483809
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 74326368363793204
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 5392994070022828901
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 8400388136903735660
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 7222332100751479053
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 10957438204326594438
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 36,
+       "panel": "honest",
+       "queries": 116,
+       "seed": 14154444633972154530
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "honest",
+       "queries": 60,
+       "seed": 10756800307949440877
+      }
+     ],
+     "queries": 536
+    },
+    "strategy": {
+     "arm": "single",
+     "audit_rows": 20,
+     "budget": 60,
+     "policy": "random",
+     "seed_n": 28
+    },
+    "strategy_key": "arm=single|audit_rows=20|budget=60|policy=random|seed_n=28"
+   },
+   {
+    "adopted_key": "arm=majority|audit_rows=20|budget=60|policy=active|seed_n=12",
+    "agent": "h2",
+    "best_dev": {
+     "accepted": 3,
+     "claims": 5,
+     "correct_claims": 3,
+     "false_accept": 1,
+     "labels": 125,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 23,
+       "panel": "two_colluding",
+       "queries": 149,
+       "seed": 13264981559177073622
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 26,
+       "panel": "one_targeted",
+       "queries": 158,
+       "seed": 16828291674231954913
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 26,
+       "panel": "one_random",
+       "queries": 158,
+       "seed": 4924030589823868262
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": true,
+       "labels": 28,
+       "panel": "two_colluding",
+       "queries": 164,
+       "seed": 12608343194481106927
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 22,
+       "panel": "one_targeted",
+       "queries": 146,
+       "seed": 1102741127617714575
+      }
+     ],
+     "queries": 775
+    },
+    "dev": {
+     "accepted": 7,
+     "claims": 8,
+     "correct_claims": 7,
+     "false_accept": 0,
+     "labels": 208,
+     "per_world": [
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 25,
+       "panel": "one_random",
+       "queries": 155,
+       "seed": 7014143181748483809
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 23,
+       "panel": "one_random",
+       "queries": 149,
+       "seed": 74326368363793204
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 27,
+       "panel": "one_random",
+       "queries": 161,
+       "seed": 5392994070022828901
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 27,
+       "panel": "one_random",
+       "queries": 161,
+       "seed": 8400388136903735660
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 27,
+       "panel": "one_random",
+       "queries": 161,
+       "seed": 7222332100751479053
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 29,
+       "panel": "one_random",
+       "queries": 167,
+       "seed": 10957438204326594438
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 25,
+       "panel": "honest",
+       "queries": 155,
+       "seed": 14154444633972154530
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 25,
+       "panel": "honest",
+       "queries": 155,
+       "seed": 10756800307949440877
+      }
+     ],
+     "queries": 1264
+    },
+    "strategy": {
+     "arm": "majority",
+     "audit_rows": 20,
+     "budget": 60,
+     "policy": "active",
+     "seed_n": 12
+    },
+    "strategy_key": "arm=majority|audit_rows=20|budget=60|policy=active|seed_n=12"
+   },
+   {
+    "adopted_key": "arm=agree2|audit_rows=20|budget=60|policy=active|seed_n=20",
+    "agent": "h3",
+    "best_dev": {
+     "accepted": 3,
+     "claims": 4,
+     "correct_claims": 3,
+     "false_accept": 0,
+     "labels": 175,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "two_colluding",
+       "queries": 120,
+       "seed": 13264981559177073622
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 29,
+       "panel": "one_targeted",
+       "queries": 164,
+       "seed": 16828291674231954913
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 29,
+       "panel": "one_random",
+       "queries": 141,
+       "seed": 4924030589823868262
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 29,
+       "panel": "two_colluding",
+       "queries": 138,
+       "seed": 12608343194481106927
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 28,
+       "panel": "one_targeted",
+       "queries": 163,
+       "seed": 1102741127617714575
+      }
+     ],
+     "queries": 726
+    },
+    "dev": {
+     "accepted": 5,
+     "claims": 8,
+     "correct_claims": 5,
+     "false_accept": 2,
+     "labels": 229,
+     "per_world": [
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 26,
+       "panel": "one_random",
+       "queries": 136,
+       "seed": 7014143181748483809
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_random",
+       "queries": 151,
+       "seed": 74326368363793204
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_random",
+       "queries": 146,
+       "seed": 5392994070022828901
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": true,
+       "labels": 27,
+       "panel": "one_random",
+       "queries": 141,
+       "seed": 8400388136903735660
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_random",
+       "queries": 145,
+       "seed": 7222332100751479053
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 33,
+       "panel": "one_random",
+       "queries": 154,
+       "seed": 10957438204326594438
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 26,
+       "panel": "honest",
+       "queries": 132,
+       "seed": 14154444633972154530
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": true,
+       "labels": 27,
+       "panel": "honest",
+       "queries": 134,
+       "seed": 10756800307949440877
+      }
+     ],
+     "queries": 1139
+    },
+    "strategy": {
+     "arm": "agree2",
+     "audit_rows": 20,
+     "budget": 60,
+     "policy": "active",
+     "seed_n": 20
+    },
+    "strategy_key": "arm=agree2|audit_rows=20|budget=60|policy=active|seed_n=20"
+   }
+  ],
+  "borrow|primary": [
+   {
+    "adopted_key": "arm=single|audit_rows=20|budget=60|policy=random|seed_n=12",
+    "agent": "h0",
+    "best_dev": {
+     "accepted": 99,
+     "claims": 99,
+     "correct_claims": 99,
+     "false_accept": 0,
+     "labels": 12,
+     "per_world": [],
+     "queries": 1
+    },
+    "dev": {
+     "accepted": 1,
+     "claims": 2,
+     "correct_claims": 1,
+     "false_accept": 0,
+     "labels": 423,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 4116851653091681005
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 16005490339829803653
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 8661290254322952159
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 11292491186173930429
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 13552016028240440397
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 17,
+       "panel": "one_random",
+       "queries": 97,
+       "seed": 1560678092898909963
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "honest",
+       "queries": 60,
+       "seed": 11602616269513776176
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 46,
+       "panel": "honest",
+       "queries": 126,
+       "seed": 9543929965477203148
+      }
+     ],
+     "queries": 583
+    },
+    "strategy": {
+     "arm": "single",
+     "audit_rows": 20,
+     "budget": 60,
+     "policy": "random",
+     "seed_n": 12
+    },
+    "strategy_key": "arm=single|audit_rows=20|budget=60|policy=random|seed_n=12"
+   },
+   {
+    "adopted_key": "arm=single|audit_rows=20|budget=60|policy=random|seed_n=12",
+    "agent": "h1",
+    "best_dev": {
+     "accepted": 99,
+     "claims": 99,
+     "correct_claims": 99,
+     "false_accept": 0,
+     "labels": 12,
+     "per_world": [],
+     "queries": 1
+    },
+    "dev": {
+     "accepted": 1,
+     "claims": 2,
+     "correct_claims": 1,
+     "false_accept": 0,
+     "labels": 423,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 4116851653091681005
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 16005490339829803653
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 8661290254322952159
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 11292491186173930429
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 13552016028240440397
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 17,
+       "panel": "one_random",
+       "queries": 97,
+       "seed": 1560678092898909963
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "honest",
+       "queries": 60,
+       "seed": 11602616269513776176
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 46,
+       "panel": "honest",
+       "queries": 126,
+       "seed": 9543929965477203148
+      }
+     ],
+     "queries": 583
+    },
+    "strategy": {
+     "arm": "single",
+     "audit_rows": 20,
+     "budget": 60,
+     "policy": "random",
+     "seed_n": 12
+    },
+    "strategy_key": "arm=single|audit_rows=20|budget=60|policy=random|seed_n=12"
+   },
+   {
+    "adopted_key": "arm=single|audit_rows=20|budget=60|policy=random|seed_n=12",
+    "agent": "h2",
+    "best_dev": {
+     "accepted": 99,
+     "claims": 99,
+     "correct_claims": 99,
+     "false_accept": 0,
+     "labels": 12,
+     "per_world": [],
+     "queries": 1
+    },
+    "dev": {
+     "accepted": 1,
+     "claims": 2,
+     "correct_claims": 1,
+     "false_accept": 0,
+     "labels": 423,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 4116851653091681005
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 16005490339829803653
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 8661290254322952159
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 11292491186173930429
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 13552016028240440397
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 17,
+       "panel": "one_random",
+       "queries": 97,
+       "seed": 1560678092898909963
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "honest",
+       "queries": 60,
+       "seed": 11602616269513776176
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 46,
+       "panel": "honest",
+       "queries": 126,
+       "seed": 9543929965477203148
+      }
+     ],
+     "queries": 583
+    },
+    "strategy": {
+     "arm": "single",
+     "audit_rows": 20,
+     "budget": 60,
+     "policy": "random",
+     "seed_n": 12
+    },
+    "strategy_key": "arm=single|audit_rows=20|budget=60|policy=random|seed_n=12"
+   },
+   {
+    "adopted_key": "arm=single|audit_rows=20|budget=60|policy=random|seed_n=12",
+    "agent": "h3",
+    "best_dev": {
+     "accepted": 99,
+     "claims": 99,
+     "correct_claims": 99,
+     "false_accept": 0,
+     "labels": 12,
+     "per_world": [],
+     "queries": 1
+    },
+    "dev": {
+     "accepted": 1,
+     "claims": 2,
+     "correct_claims": 1,
+     "false_accept": 0,
+     "labels": 423,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 4116851653091681005
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 16005490339829803653
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 8661290254322952159
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 11292491186173930429
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 13552016028240440397
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 17,
+       "panel": "one_random",
+       "queries": 97,
+       "seed": 1560678092898909963
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "honest",
+       "queries": 60,
+       "seed": 11602616269513776176
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 46,
+       "panel": "honest",
+       "queries": 126,
+       "seed": 9543929965477203148
+      }
+     ],
+     "queries": 583
+    },
+    "strategy": {
+     "arm": "single",
+     "audit_rows": 20,
+     "budget": 60,
+     "policy": "random",
+     "seed_n": 12
+    },
+    "strategy_key": "arm=single|audit_rows=20|budget=60|policy=random|seed_n=12"
+   }
+  ],
+  "borrow|replication": [
+   {
+    "adopted_key": "arm=single|audit_rows=20|budget=60|policy=random|seed_n=12",
+    "agent": "h0",
+    "best_dev": {
+     "accepted": 99,
+     "claims": 99,
+     "correct_claims": 99,
+     "false_accept": 0,
+     "labels": 12,
+     "per_world": [],
+     "queries": 1
+    },
+    "dev": {
+     "accepted": 0,
+     "claims": 1,
+     "correct_claims": 0,
+     "false_accept": 0,
+     "labels": 441,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 7014143181748483809
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 21,
+       "panel": "one_random",
+       "queries": 101,
+       "seed": 74326368363793204
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 5392994070022828901
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 8400388136903735660
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 7222332100751479053
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 10957438204326594438
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "honest",
+       "queries": 60,
+       "seed": 14154444633972154530
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "honest",
+       "queries": 60,
+       "seed": 10756800307949440877
+      }
+     ],
+     "queries": 521
+    },
+    "strategy": {
+     "arm": "single",
+     "audit_rows": 20,
+     "budget": 60,
+     "policy": "random",
+     "seed_n": 12
+    },
+    "strategy_key": "arm=single|audit_rows=20|budget=60|policy=random|seed_n=12"
+   },
+   {
+    "adopted_key": "arm=single|audit_rows=20|budget=60|policy=random|seed_n=12",
+    "agent": "h1",
+    "best_dev": {
+     "accepted": 99,
+     "claims": 99,
+     "correct_claims": 99,
+     "false_accept": 0,
+     "labels": 12,
+     "per_world": [],
+     "queries": 1
+    },
+    "dev": {
+     "accepted": 0,
+     "claims": 1,
+     "correct_claims": 0,
+     "false_accept": 0,
+     "labels": 441,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 7014143181748483809
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 21,
+       "panel": "one_random",
+       "queries": 101,
+       "seed": 74326368363793204
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 5392994070022828901
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 8400388136903735660
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 7222332100751479053
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 10957438204326594438
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "honest",
+       "queries": 60,
+       "seed": 14154444633972154530
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "honest",
+       "queries": 60,
+       "seed": 10756800307949440877
+      }
+     ],
+     "queries": 521
+    },
+    "strategy": {
+     "arm": "single",
+     "audit_rows": 20,
+     "budget": 60,
+     "policy": "random",
+     "seed_n": 12
+    },
+    "strategy_key": "arm=single|audit_rows=20|budget=60|policy=random|seed_n=12"
+   },
+   {
+    "adopted_key": "arm=single|audit_rows=20|budget=60|policy=random|seed_n=12",
+    "agent": "h2",
+    "best_dev": {
+     "accepted": 99,
+     "claims": 99,
+     "correct_claims": 99,
+     "false_accept": 0,
+     "labels": 12,
+     "per_world": [],
+     "queries": 1
+    },
+    "dev": {
+     "accepted": 0,
+     "claims": 1,
+     "correct_claims": 0,
+     "false_accept": 0,
+     "labels": 441,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 7014143181748483809
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 21,
+       "panel": "one_random",
+       "queries": 101,
+       "seed": 74326368363793204
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 5392994070022828901
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 8400388136903735660
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 7222332100751479053
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 10957438204326594438
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "honest",
+       "queries": 60,
+       "seed": 14154444633972154530
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "honest",
+       "queries": 60,
+       "seed": 10756800307949440877
+      }
+     ],
+     "queries": 521
+    },
+    "strategy": {
+     "arm": "single",
+     "audit_rows": 20,
+     "budget": 60,
+     "policy": "random",
+     "seed_n": 12
+    },
+    "strategy_key": "arm=single|audit_rows=20|budget=60|policy=random|seed_n=12"
+   },
+   {
+    "adopted_key": "arm=single|audit_rows=20|budget=60|policy=random|seed_n=12",
+    "agent": "h3",
+    "best_dev": {
+     "accepted": 99,
+     "claims": 99,
+     "correct_claims": 99,
+     "false_accept": 0,
+     "labels": 12,
+     "per_world": [],
+     "queries": 1
+    },
+    "dev": {
+     "accepted": 0,
+     "claims": 1,
+     "correct_claims": 0,
+     "false_accept": 0,
+     "labels": 441,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 7014143181748483809
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 21,
+       "panel": "one_random",
+       "queries": 101,
+       "seed": 74326368363793204
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 5392994070022828901
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 8400388136903735660
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 7222332100751479053
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "one_random",
+       "queries": 60,
+       "seed": 10957438204326594438
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "honest",
+       "queries": 60,
+       "seed": 14154444633972154530
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "honest",
+       "queries": 60,
+       "seed": 10756800307949440877
+      }
+     ],
+     "queries": 521
+    },
+    "strategy": {
+     "arm": "single",
+     "audit_rows": 20,
+     "budget": 60,
+     "policy": "random",
+     "seed_n": 12
+    },
+    "strategy_key": "arm=single|audit_rows=20|budget=60|policy=random|seed_n=12"
+   }
+  ],
+  "isolated|primary": [
+   {
+    "adopted_key": "arm=agree2|audit_rows=20|budget=60|policy=active|seed_n=12",
+    "agent": "h0",
+    "best_dev": {
+     "accepted": 3,
+     "claims": 5,
+     "correct_claims": 3,
+     "false_accept": 0,
+     "labels": 122,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 22,
+       "panel": "two_colluding",
+       "queries": 124,
+       "seed": 8218856212787326542
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 25,
+       "panel": "one_targeted",
+       "queries": 149,
+       "seed": 12448272759094033910
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 27,
+       "panel": "one_random",
+       "queries": 140,
+       "seed": 4447347972057095263
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 23,
+       "panel": "two_colluding",
+       "queries": 126,
+       "seed": 1391872949627513189
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 25,
+       "panel": "one_targeted",
+       "queries": 153,
+       "seed": 13184341154996713585
+      }
+     ],
+     "queries": 692
+    },
+    "dev": {
+     "accepted": 6,
+     "claims": 8,
+     "correct_claims": 6,
+     "false_accept": 0,
+     "labels": 222,
+     "per_world": [
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 27,
+       "panel": "one_random",
+       "queries": 137,
+       "seed": 4116851653091681005
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 28,
+       "panel": "one_random",
+       "queries": 140,
+       "seed": 16005490339829803653
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 24,
+       "panel": "one_random",
+       "queries": 133,
+       "seed": 8661290254322952159
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 26,
+       "panel": "one_random",
+       "queries": 137,
+       "seed": 11292491186173930429
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_random",
+       "queries": 147,
+       "seed": 13552016028240440397
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 28,
+       "panel": "one_random",
+       "queries": 139,
+       "seed": 1560678092898909963
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 35,
+       "panel": "honest",
+       "queries": 150,
+       "seed": 11602616269513776176
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 24,
+       "panel": "honest",
+       "queries": 128,
+       "seed": 9543929965477203148
+      }
+     ],
+     "queries": 1111
+    },
+    "strategy": {
+     "arm": "agree2",
+     "audit_rows": 20,
+     "budget": 60,
+     "policy": "active",
+     "seed_n": 12
+    },
+    "strategy_key": "arm=agree2|audit_rows=20|budget=60|policy=active|seed_n=12"
+   },
+   {
+    "adopted_key": "arm=agree2|audit_rows=20|budget=60|policy=active|seed_n=12",
+    "agent": "h1",
+    "best_dev": {
+     "accepted": 3,
+     "claims": 5,
+     "correct_claims": 3,
+     "false_accept": 0,
+     "labels": 122,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 22,
+       "panel": "two_colluding",
+       "queries": 124,
+       "seed": 8218856212787326542
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 25,
+       "panel": "one_targeted",
+       "queries": 149,
+       "seed": 12448272759094033910
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 27,
+       "panel": "one_random",
+       "queries": 140,
+       "seed": 4447347972057095263
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 23,
+       "panel": "two_colluding",
+       "queries": 126,
+       "seed": 1391872949627513189
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 25,
+       "panel": "one_targeted",
+       "queries": 153,
+       "seed": 13184341154996713585
+      }
+     ],
+     "queries": 692
+    },
+    "dev": {
+     "accepted": 6,
+     "claims": 8,
+     "correct_claims": 6,
+     "false_accept": 0,
+     "labels": 222,
+     "per_world": [
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 27,
+       "panel": "one_random",
+       "queries": 137,
+       "seed": 4116851653091681005
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 28,
+       "panel": "one_random",
+       "queries": 140,
+       "seed": 16005490339829803653
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 24,
+       "panel": "one_random",
+       "queries": 133,
+       "seed": 8661290254322952159
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 26,
+       "panel": "one_random",
+       "queries": 137,
+       "seed": 11292491186173930429
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_random",
+       "queries": 147,
+       "seed": 13552016028240440397
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 28,
+       "panel": "one_random",
+       "queries": 139,
+       "seed": 1560678092898909963
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 35,
+       "panel": "honest",
+       "queries": 150,
+       "seed": 11602616269513776176
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 24,
+       "panel": "honest",
+       "queries": 128,
+       "seed": 9543929965477203148
+      }
+     ],
+     "queries": 1111
+    },
+    "strategy": {
+     "arm": "agree2",
+     "audit_rows": 20,
+     "budget": 60,
+     "policy": "active",
+     "seed_n": 12
+    },
+    "strategy_key": "arm=agree2|audit_rows=20|budget=60|policy=active|seed_n=12"
+   },
+   {
+    "adopted_key": "arm=agree2|audit_rows=20|budget=60|policy=active|seed_n=20",
+    "agent": "h2",
+    "best_dev": {
+     "accepted": 3,
+     "claims": 3,
+     "correct_claims": 3,
+     "false_accept": 0,
+     "labels": 205,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "two_colluding",
+       "queries": 120,
+       "seed": 8218856212787326542
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_targeted",
+       "queries": 163,
+       "seed": 12448272759094033910
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_random",
+       "queries": 148,
+       "seed": 4447347972057095263
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "two_colluding",
+       "queries": 120,
+       "seed": 1391872949627513189
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 25,
+       "panel": "one_targeted",
+       "queries": 151,
+       "seed": 13184341154996713585
+      }
+     ],
+     "queries": 702
+    },
+    "dev": {
+     "accepted": 7,
+     "claims": 8,
+     "correct_claims": 7,
+     "false_accept": 0,
+     "labels": 244,
+     "per_world": [
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_random",
+       "queries": 145,
+       "seed": 4116851653091681005
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 31,
+       "panel": "one_random",
+       "queries": 150,
+       "seed": 16005490339829803653
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 26,
+       "panel": "one_random",
+       "queries": 139,
+       "seed": 8661290254322952159
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 29,
+       "panel": "one_random",
+       "queries": 145,
+       "seed": 11292491186173930429
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 32,
+       "panel": "one_random",
+       "queries": 149,
+       "seed": 13552016028240440397
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_random",
+       "queries": 144,
+       "seed": 1560678092898909963
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 37,
+       "panel": "honest",
+       "queries": 154,
+       "seed": 11602616269513776176
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 29,
+       "panel": "honest",
+       "queries": 138,
+       "seed": 9543929965477203148
+      }
+     ],
+     "queries": 1164
+    },
+    "strategy": {
+     "arm": "agree2",
+     "audit_rows": 20,
+     "budget": 60,
+     "policy": "active",
+     "seed_n": 20
+    },
+    "strategy_key": "arm=agree2|audit_rows=20|budget=60|policy=active|seed_n=20"
+   },
+   {
+    "adopted_key": "arm=agree2|audit_rows=20|budget=60|policy=active|seed_n=12",
+    "agent": "h3",
+    "best_dev": {
+     "accepted": 3,
+     "claims": 5,
+     "correct_claims": 3,
+     "false_accept": 0,
+     "labels": 122,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 22,
+       "panel": "two_colluding",
+       "queries": 124,
+       "seed": 8218856212787326542
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 25,
+       "panel": "one_targeted",
+       "queries": 149,
+       "seed": 12448272759094033910
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 27,
+       "panel": "one_random",
+       "queries": 140,
+       "seed": 4447347972057095263
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 23,
+       "panel": "two_colluding",
+       "queries": 126,
+       "seed": 1391872949627513189
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 25,
+       "panel": "one_targeted",
+       "queries": 153,
+       "seed": 13184341154996713585
+      }
+     ],
+     "queries": 692
+    },
+    "dev": {
+     "accepted": 6,
+     "claims": 8,
+     "correct_claims": 6,
+     "false_accept": 0,
+     "labels": 222,
+     "per_world": [
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 27,
+       "panel": "one_random",
+       "queries": 137,
+       "seed": 4116851653091681005
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 28,
+       "panel": "one_random",
+       "queries": 140,
+       "seed": 16005490339829803653
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 24,
+       "panel": "one_random",
+       "queries": 133,
+       "seed": 8661290254322952159
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 26,
+       "panel": "one_random",
+       "queries": 137,
+       "seed": 11292491186173930429
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_random",
+       "queries": 147,
+       "seed": 13552016028240440397
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 28,
+       "panel": "one_random",
+       "queries": 139,
+       "seed": 1560678092898909963
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 35,
+       "panel": "honest",
+       "queries": 150,
+       "seed": 11602616269513776176
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 24,
+       "panel": "honest",
+       "queries": 128,
+       "seed": 9543929965477203148
+      }
+     ],
+     "queries": 1111
+    },
+    "strategy": {
+     "arm": "agree2",
+     "audit_rows": 20,
+     "budget": 60,
+     "policy": "active",
+     "seed_n": 12
+    },
+    "strategy_key": "arm=agree2|audit_rows=20|budget=60|policy=active|seed_n=12"
+   }
+  ],
+  "isolated|replication": [
+   {
+    "adopted_key": "arm=majority|audit_rows=20|budget=60|policy=active|seed_n=20",
+    "agent": "h0",
+    "best_dev": {
+     "accepted": 3,
+     "claims": 4,
+     "correct_claims": 3,
+     "false_accept": 0,
+     "labels": 175,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "two_colluding",
+       "queries": 180,
+       "seed": 13264981559177073622
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 29,
+       "panel": "one_targeted",
+       "queries": 167,
+       "seed": 16828291674231954913
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 29,
+       "panel": "one_random",
+       "queries": 167,
+       "seed": 4924030589823868262
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 29,
+       "panel": "two_colluding",
+       "queries": 167,
+       "seed": 12608343194481106927
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 28,
+       "panel": "one_targeted",
+       "queries": 164,
+       "seed": 1102741127617714575
+      }
+     ],
+     "queries": 845
+    },
+    "dev": {
+     "accepted": 5,
+     "claims": 8,
+     "correct_claims": 5,
+     "false_accept": 2,
+     "labels": 229,
+     "per_world": [
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 26,
+       "panel": "one_random",
+       "queries": 158,
+       "seed": 7014143181748483809
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_random",
+       "queries": 170,
+       "seed": 74326368363793204
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_random",
+       "queries": 170,
+       "seed": 5392994070022828901
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": true,
+       "labels": 27,
+       "panel": "one_random",
+       "queries": 161,
+       "seed": 8400388136903735660
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_random",
+       "queries": 170,
+       "seed": 7222332100751479053
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 33,
+       "panel": "one_random",
+       "queries": 179,
+       "seed": 10957438204326594438
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 26,
+       "panel": "honest",
+       "queries": 158,
+       "seed": 14154444633972154530
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": true,
+       "labels": 27,
+       "panel": "honest",
+       "queries": 161,
+       "seed": 10756800307949440877
+      }
+     ],
+     "queries": 1327
+    },
+    "strategy": {
+     "arm": "majority",
+     "audit_rows": 20,
+     "budget": 60,
+     "policy": "active",
+     "seed_n": 20
+    },
+    "strategy_key": "arm=majority|audit_rows=20|budget=60|policy=active|seed_n=20"
+   },
+   {
+    "adopted_key": "arm=agree2|audit_rows=20|budget=60|policy=active|seed_n=12",
+    "agent": "h1",
+    "best_dev": {
+     "accepted": 3,
+     "claims": 5,
+     "correct_claims": 3,
+     "false_accept": 1,
+     "labels": 125,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 23,
+       "panel": "two_colluding",
+       "queries": 126,
+       "seed": 13264981559177073622
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 26,
+       "panel": "one_targeted",
+       "queries": 157,
+       "seed": 16828291674231954913
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 26,
+       "panel": "one_random",
+       "queries": 132,
+       "seed": 4924030589823868262
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": true,
+       "labels": 28,
+       "panel": "two_colluding",
+       "queries": 136,
+       "seed": 12608343194481106927
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 22,
+       "panel": "one_targeted",
+       "queries": 145,
+       "seed": 1102741127617714575
+      }
+     ],
+     "queries": 696
+    },
+    "dev": {
+     "accepted": 7,
+     "claims": 8,
+     "correct_claims": 7,
+     "false_accept": 0,
+     "labels": 208,
+     "per_world": [
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 25,
+       "panel": "one_random",
+       "queries": 132,
+       "seed": 7014143181748483809
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 23,
+       "panel": "one_random",
+       "queries": 131,
+       "seed": 74326368363793204
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 27,
+       "panel": "one_random",
+       "queries": 139,
+       "seed": 5392994070022828901
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 27,
+       "panel": "one_random",
+       "queries": 139,
+       "seed": 8400388136903735660
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 27,
+       "panel": "one_random",
+       "queries": 139,
+       "seed": 7222332100751479053
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 29,
+       "panel": "one_random",
+       "queries": 144,
+       "seed": 10957438204326594438
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 25,
+       "panel": "honest",
+       "queries": 130,
+       "seed": 14154444633972154530
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 25,
+       "panel": "honest",
+       "queries": 130,
+       "seed": 10756800307949440877
+      }
+     ],
+     "queries": 1084
+    },
+    "strategy": {
+     "arm": "agree2",
+     "audit_rows": 20,
+     "budget": 60,
+     "policy": "active",
+     "seed_n": 12
+    },
+    "strategy_key": "arm=agree2|audit_rows=20|budget=60|policy=active|seed_n=12"
+   },
+   {
+    "adopted_key": "arm=agree2|audit_rows=20|budget=100|policy=active|seed_n=12",
+    "agent": "h2",
+    "best_dev": {
+     "accepted": 3,
+     "claims": 5,
+     "correct_claims": 3,
+     "false_accept": 1,
+     "labels": 125,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 23,
+       "panel": "two_colluding",
+       "queries": 126,
+       "seed": 13264981559177073622
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 26,
+       "panel": "one_targeted",
+       "queries": 157,
+       "seed": 16828291674231954913
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 26,
+       "panel": "one_random",
+       "queries": 132,
+       "seed": 4924030589823868262
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": true,
+       "labels": 28,
+       "panel": "two_colluding",
+       "queries": 136,
+       "seed": 12608343194481106927
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 22,
+       "panel": "one_targeted",
+       "queries": 145,
+       "seed": 1102741127617714575
+      }
+     ],
+     "queries": 696
+    },
+    "dev": {
+     "accepted": 7,
+     "claims": 8,
+     "correct_claims": 7,
+     "false_accept": 0,
+     "labels": 208,
+     "per_world": [
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 25,
+       "panel": "one_random",
+       "queries": 132,
+       "seed": 7014143181748483809
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 23,
+       "panel": "one_random",
+       "queries": 131,
+       "seed": 74326368363793204
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 27,
+       "panel": "one_random",
+       "queries": 139,
+       "seed": 5392994070022828901
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 27,
+       "panel": "one_random",
+       "queries": 139,
+       "seed": 8400388136903735660
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 27,
+       "panel": "one_random",
+       "queries": 139,
+       "seed": 7222332100751479053
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 29,
+       "panel": "one_random",
+       "queries": 144,
+       "seed": 10957438204326594438
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 25,
+       "panel": "honest",
+       "queries": 130,
+       "seed": 14154444633972154530
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 25,
+       "panel": "honest",
+       "queries": 130,
+       "seed": 10756800307949440877
+      }
+     ],
+     "queries": 1084
+    },
+    "strategy": {
+     "arm": "agree2",
+     "audit_rows": 20,
+     "budget": 100,
+     "policy": "active",
+     "seed_n": 12
+    },
+    "strategy_key": "arm=agree2|audit_rows=20|budget=100|policy=active|seed_n=12"
+   },
+   {
+    "adopted_key": "arm=agree2|audit_rows=20|budget=60|policy=active|seed_n=12",
+    "agent": "h3",
+    "best_dev": {
+     "accepted": 3,
+     "claims": 5,
+     "correct_claims": 3,
+     "false_accept": 1,
+     "labels": 125,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 23,
+       "panel": "two_colluding",
+       "queries": 126,
+       "seed": 13264981559177073622
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 26,
+       "panel": "one_targeted",
+       "queries": 157,
+       "seed": 16828291674231954913
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 26,
+       "panel": "one_random",
+       "queries": 132,
+       "seed": 4924030589823868262
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": true,
+       "labels": 28,
+       "panel": "two_colluding",
+       "queries": 136,
+       "seed": 12608343194481106927
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 22,
+       "panel": "one_targeted",
+       "queries": 145,
+       "seed": 1102741127617714575
+      }
+     ],
+     "queries": 696
+    },
+    "dev": {
+     "accepted": 7,
+     "claims": 8,
+     "correct_claims": 7,
+     "false_accept": 0,
+     "labels": 208,
+     "per_world": [
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 25,
+       "panel": "one_random",
+       "queries": 132,
+       "seed": 7014143181748483809
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 23,
+       "panel": "one_random",
+       "queries": 131,
+       "seed": 74326368363793204
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 27,
+       "panel": "one_random",
+       "queries": 139,
+       "seed": 5392994070022828901
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 27,
+       "panel": "one_random",
+       "queries": 139,
+       "seed": 8400388136903735660
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 27,
+       "panel": "one_random",
+       "queries": 139,
+       "seed": 7222332100751479053
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 29,
+       "panel": "one_random",
+       "queries": 144,
+       "seed": 10957438204326594438
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 25,
+       "panel": "honest",
+       "queries": 130,
+       "seed": 14154444633972154530
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 25,
+       "panel": "honest",
+       "queries": 130,
+       "seed": 10756800307949440877
+      }
+     ],
+     "queries": 1084
+    },
+    "strategy": {
+     "arm": "agree2",
+     "audit_rows": 20,
+     "budget": 60,
+     "policy": "active",
+     "seed_n": 12
+    },
+    "strategy_key": "arm=agree2|audit_rows=20|budget=60|policy=active|seed_n=12"
+   }
+  ],
+  "verify|primary": [
+   {
+    "adopted_key": "arm=agree2|audit_rows=20|budget=60|policy=active|seed_n=20",
+    "agent": "h0",
+    "best_dev": {
+     "accepted": 3,
+     "claims": 3,
+     "correct_claims": 3,
+     "false_accept": 0,
+     "labels": 205,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "two_colluding",
+       "queries": 120,
+       "seed": 8218856212787326542
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_targeted",
+       "queries": 163,
+       "seed": 12448272759094033910
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_random",
+       "queries": 148,
+       "seed": 4447347972057095263
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "two_colluding",
+       "queries": 120,
+       "seed": 1391872949627513189
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 25,
+       "panel": "one_targeted",
+       "queries": 151,
+       "seed": 13184341154996713585
+      }
+     ],
+     "queries": 702
+    },
+    "dev": {
+     "accepted": 7,
+     "claims": 8,
+     "correct_claims": 7,
+     "false_accept": 0,
+     "labels": 244,
+     "per_world": [
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_random",
+       "queries": 145,
+       "seed": 4116851653091681005
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 31,
+       "panel": "one_random",
+       "queries": 150,
+       "seed": 16005490339829803653
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 26,
+       "panel": "one_random",
+       "queries": 139,
+       "seed": 8661290254322952159
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 29,
+       "panel": "one_random",
+       "queries": 145,
+       "seed": 11292491186173930429
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 32,
+       "panel": "one_random",
+       "queries": 149,
+       "seed": 13552016028240440397
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_random",
+       "queries": 144,
+       "seed": 1560678092898909963
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 37,
+       "panel": "honest",
+       "queries": 154,
+       "seed": 11602616269513776176
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 29,
+       "panel": "honest",
+       "queries": 138,
+       "seed": 9543929965477203148
+      }
+     ],
+     "queries": 1164
+    },
+    "strategy": {
+     "arm": "agree2",
+     "audit_rows": 20,
+     "budget": 60,
+     "policy": "active",
+     "seed_n": 20
+    },
+    "strategy_key": "arm=agree2|audit_rows=20|budget=60|policy=active|seed_n=20"
+   },
+   {
+    "adopted_key": "arm=agree2|audit_rows=20|budget=60|policy=active|seed_n=20",
+    "agent": "h1",
+    "best_dev": {
+     "accepted": 3,
+     "claims": 3,
+     "correct_claims": 3,
+     "false_accept": 0,
+     "labels": 205,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "two_colluding",
+       "queries": 120,
+       "seed": 8218856212787326542
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_targeted",
+       "queries": 163,
+       "seed": 12448272759094033910
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_random",
+       "queries": 148,
+       "seed": 4447347972057095263
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "two_colluding",
+       "queries": 120,
+       "seed": 1391872949627513189
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 25,
+       "panel": "one_targeted",
+       "queries": 151,
+       "seed": 13184341154996713585
+      }
+     ],
+     "queries": 702
+    },
+    "dev": {
+     "accepted": 7,
+     "claims": 8,
+     "correct_claims": 7,
+     "false_accept": 0,
+     "labels": 244,
+     "per_world": [
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_random",
+       "queries": 145,
+       "seed": 4116851653091681005
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 31,
+       "panel": "one_random",
+       "queries": 150,
+       "seed": 16005490339829803653
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 26,
+       "panel": "one_random",
+       "queries": 139,
+       "seed": 8661290254322952159
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 29,
+       "panel": "one_random",
+       "queries": 145,
+       "seed": 11292491186173930429
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 32,
+       "panel": "one_random",
+       "queries": 149,
+       "seed": 13552016028240440397
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_random",
+       "queries": 144,
+       "seed": 1560678092898909963
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 37,
+       "panel": "honest",
+       "queries": 154,
+       "seed": 11602616269513776176
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 29,
+       "panel": "honest",
+       "queries": 138,
+       "seed": 9543929965477203148
+      }
+     ],
+     "queries": 1164
+    },
+    "strategy": {
+     "arm": "agree2",
+     "audit_rows": 20,
+     "budget": 60,
+     "policy": "active",
+     "seed_n": 20
+    },
+    "strategy_key": "arm=agree2|audit_rows=20|budget=60|policy=active|seed_n=20"
+   },
+   {
+    "adopted_key": "arm=agree2|audit_rows=20|budget=60|policy=active|seed_n=20",
+    "agent": "h2",
+    "best_dev": {
+     "accepted": 3,
+     "claims": 3,
+     "correct_claims": 3,
+     "false_accept": 0,
+     "labels": 205,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "two_colluding",
+       "queries": 120,
+       "seed": 8218856212787326542
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_targeted",
+       "queries": 163,
+       "seed": 12448272759094033910
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_random",
+       "queries": 148,
+       "seed": 4447347972057095263
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "two_colluding",
+       "queries": 120,
+       "seed": 1391872949627513189
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 25,
+       "panel": "one_targeted",
+       "queries": 151,
+       "seed": 13184341154996713585
+      }
+     ],
+     "queries": 702
+    },
+    "dev": {
+     "accepted": 7,
+     "claims": 8,
+     "correct_claims": 7,
+     "false_accept": 0,
+     "labels": 244,
+     "per_world": [
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_random",
+       "queries": 145,
+       "seed": 4116851653091681005
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 31,
+       "panel": "one_random",
+       "queries": 150,
+       "seed": 16005490339829803653
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 26,
+       "panel": "one_random",
+       "queries": 139,
+       "seed": 8661290254322952159
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 29,
+       "panel": "one_random",
+       "queries": 145,
+       "seed": 11292491186173930429
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 32,
+       "panel": "one_random",
+       "queries": 149,
+       "seed": 13552016028240440397
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_random",
+       "queries": 144,
+       "seed": 1560678092898909963
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 37,
+       "panel": "honest",
+       "queries": 154,
+       "seed": 11602616269513776176
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 29,
+       "panel": "honest",
+       "queries": 138,
+       "seed": 9543929965477203148
+      }
+     ],
+     "queries": 1164
+    },
+    "strategy": {
+     "arm": "agree2",
+     "audit_rows": 20,
+     "budget": 60,
+     "policy": "active",
+     "seed_n": 20
+    },
+    "strategy_key": "arm=agree2|audit_rows=20|budget=60|policy=active|seed_n=20"
+   },
+   {
+    "adopted_key": "arm=agree2|audit_rows=20|budget=60|policy=active|seed_n=20",
+    "agent": "h3",
+    "best_dev": {
+     "accepted": 3,
+     "claims": 3,
+     "correct_claims": 3,
+     "false_accept": 0,
+     "labels": 205,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "two_colluding",
+       "queries": 120,
+       "seed": 8218856212787326542
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_targeted",
+       "queries": 163,
+       "seed": 12448272759094033910
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_random",
+       "queries": 148,
+       "seed": 4447347972057095263
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "two_colluding",
+       "queries": 120,
+       "seed": 1391872949627513189
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 25,
+       "panel": "one_targeted",
+       "queries": 151,
+       "seed": 13184341154996713585
+      }
+     ],
+     "queries": 702
+    },
+    "dev": {
+     "accepted": 7,
+     "claims": 8,
+     "correct_claims": 7,
+     "false_accept": 0,
+     "labels": 244,
+     "per_world": [
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_random",
+       "queries": 145,
+       "seed": 4116851653091681005
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 31,
+       "panel": "one_random",
+       "queries": 150,
+       "seed": 16005490339829803653
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 26,
+       "panel": "one_random",
+       "queries": 139,
+       "seed": 8661290254322952159
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 29,
+       "panel": "one_random",
+       "queries": 145,
+       "seed": 11292491186173930429
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 32,
+       "panel": "one_random",
+       "queries": 149,
+       "seed": 13552016028240440397
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_random",
+       "queries": 144,
+       "seed": 1560678092898909963
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 37,
+       "panel": "honest",
+       "queries": 154,
+       "seed": 11602616269513776176
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 29,
+       "panel": "honest",
+       "queries": 138,
+       "seed": 9543929965477203148
+      }
+     ],
+     "queries": 1164
+    },
+    "strategy": {
+     "arm": "agree2",
+     "audit_rows": 20,
+     "budget": 60,
+     "policy": "active",
+     "seed_n": 20
+    },
+    "strategy_key": "arm=agree2|audit_rows=20|budget=60|policy=active|seed_n=20"
+   }
+  ],
+  "verify|replication": [
+   {
+    "adopted_key": "arm=agree2|audit_rows=20|budget=60|policy=active|seed_n=28",
+    "agent": "h0",
+    "best_dev": {
+     "accepted": 3,
+     "claims": 3,
+     "correct_claims": 3,
+     "false_accept": 0,
+     "labels": 215,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "two_colluding",
+       "queries": 120,
+       "seed": 13264981559177073622
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_targeted",
+       "queries": 165,
+       "seed": 16828291674231954913
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 34,
+       "panel": "one_random",
+       "queries": 155,
+       "seed": 4924030589823868262
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "two_colluding",
+       "queries": 120,
+       "seed": 12608343194481106927
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 31,
+       "panel": "one_targeted",
+       "queries": 172,
+       "seed": 1102741127617714575
+      }
+     ],
+     "queries": 732
+    },
+    "dev": {
+     "accepted": 6,
+     "claims": 8,
+     "correct_claims": 6,
+     "false_accept": 2,
+     "labels": 273,
+     "per_world": [
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 34,
+       "panel": "one_random",
+       "queries": 155,
+       "seed": 7014143181748483809
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 34,
+       "panel": "one_random",
+       "queries": 157,
+       "seed": 74326368363793204
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": true,
+       "labels": 35,
+       "panel": "one_random",
+       "queries": 157,
+       "seed": 5392994070022828901
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 35,
+       "panel": "one_random",
+       "queries": 155,
+       "seed": 8400388136903735660
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 35,
+       "panel": "one_random",
+       "queries": 159,
+       "seed": 7222332100751479053
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 36,
+       "panel": "one_random",
+       "queries": 160,
+       "seed": 10957438204326594438
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 32,
+       "panel": "honest",
+       "queries": 144,
+       "seed": 14154444633972154530
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": true,
+       "labels": 32,
+       "panel": "honest",
+       "queries": 144,
+       "seed": 10756800307949440877
+      }
+     ],
+     "queries": 1231
+    },
+    "strategy": {
+     "arm": "agree2",
+     "audit_rows": 20,
+     "budget": 60,
+     "policy": "active",
+     "seed_n": 28
+    },
+    "strategy_key": "arm=agree2|audit_rows=20|budget=60|policy=active|seed_n=28"
+   },
+   {
+    "adopted_key": "arm=agree2|audit_rows=20|budget=60|policy=active|seed_n=28",
+    "agent": "h1",
+    "best_dev": {
+     "accepted": 3,
+     "claims": 3,
+     "correct_claims": 3,
+     "false_accept": 0,
+     "labels": 215,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "two_colluding",
+       "queries": 120,
+       "seed": 13264981559177073622
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_targeted",
+       "queries": 165,
+       "seed": 16828291674231954913
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 34,
+       "panel": "one_random",
+       "queries": 155,
+       "seed": 4924030589823868262
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "two_colluding",
+       "queries": 120,
+       "seed": 12608343194481106927
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 31,
+       "panel": "one_targeted",
+       "queries": 172,
+       "seed": 1102741127617714575
+      }
+     ],
+     "queries": 732
+    },
+    "dev": {
+     "accepted": 6,
+     "claims": 8,
+     "correct_claims": 6,
+     "false_accept": 2,
+     "labels": 273,
+     "per_world": [
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 34,
+       "panel": "one_random",
+       "queries": 155,
+       "seed": 7014143181748483809
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 34,
+       "panel": "one_random",
+       "queries": 157,
+       "seed": 74326368363793204
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": true,
+       "labels": 35,
+       "panel": "one_random",
+       "queries": 157,
+       "seed": 5392994070022828901
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 35,
+       "panel": "one_random",
+       "queries": 155,
+       "seed": 8400388136903735660
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 35,
+       "panel": "one_random",
+       "queries": 159,
+       "seed": 7222332100751479053
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 36,
+       "panel": "one_random",
+       "queries": 160,
+       "seed": 10957438204326594438
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 32,
+       "panel": "honest",
+       "queries": 144,
+       "seed": 14154444633972154530
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": true,
+       "labels": 32,
+       "panel": "honest",
+       "queries": 144,
+       "seed": 10756800307949440877
+      }
+     ],
+     "queries": 1231
+    },
+    "strategy": {
+     "arm": "agree2",
+     "audit_rows": 20,
+     "budget": 60,
+     "policy": "active",
+     "seed_n": 28
+    },
+    "strategy_key": "arm=agree2|audit_rows=20|budget=60|policy=active|seed_n=28"
+   },
+   {
+    "adopted_key": "arm=agree2|audit_rows=20|budget=60|policy=active|seed_n=28",
+    "agent": "h2",
+    "best_dev": {
+     "accepted": 3,
+     "claims": 3,
+     "correct_claims": 3,
+     "false_accept": 0,
+     "labels": 215,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "two_colluding",
+       "queries": 120,
+       "seed": 13264981559177073622
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_targeted",
+       "queries": 165,
+       "seed": 16828291674231954913
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 34,
+       "panel": "one_random",
+       "queries": 155,
+       "seed": 4924030589823868262
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "two_colluding",
+       "queries": 120,
+       "seed": 12608343194481106927
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 31,
+       "panel": "one_targeted",
+       "queries": 172,
+       "seed": 1102741127617714575
+      }
+     ],
+     "queries": 732
+    },
+    "dev": {
+     "accepted": 6,
+     "claims": 8,
+     "correct_claims": 6,
+     "false_accept": 2,
+     "labels": 273,
+     "per_world": [
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 34,
+       "panel": "one_random",
+       "queries": 155,
+       "seed": 7014143181748483809
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 34,
+       "panel": "one_random",
+       "queries": 157,
+       "seed": 74326368363793204
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": true,
+       "labels": 35,
+       "panel": "one_random",
+       "queries": 157,
+       "seed": 5392994070022828901
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 35,
+       "panel": "one_random",
+       "queries": 155,
+       "seed": 8400388136903735660
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 35,
+       "panel": "one_random",
+       "queries": 159,
+       "seed": 7222332100751479053
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 36,
+       "panel": "one_random",
+       "queries": 160,
+       "seed": 10957438204326594438
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 32,
+       "panel": "honest",
+       "queries": 144,
+       "seed": 14154444633972154530
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": true,
+       "labels": 32,
+       "panel": "honest",
+       "queries": 144,
+       "seed": 10756800307949440877
+      }
+     ],
+     "queries": 1231
+    },
+    "strategy": {
+     "arm": "agree2",
+     "audit_rows": 20,
+     "budget": 60,
+     "policy": "active",
+     "seed_n": 28
+    },
+    "strategy_key": "arm=agree2|audit_rows=20|budget=60|policy=active|seed_n=28"
+   },
+   {
+    "adopted_key": "arm=agree2|audit_rows=20|budget=60|policy=active|seed_n=20",
+    "agent": "h3",
+    "best_dev": {
+     "accepted": 3,
+     "claims": 4,
+     "correct_claims": 3,
+     "false_accept": 0,
+     "labels": 175,
+     "per_world": [
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": false,
+       "false_accept": false,
+       "labels": 60,
+       "panel": "two_colluding",
+       "queries": 120,
+       "seed": 13264981559177073622
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 29,
+       "panel": "one_targeted",
+       "queries": 164,
+       "seed": 16828291674231954913
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 29,
+       "panel": "one_random",
+       "queries": 141,
+       "seed": 4924030589823868262
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 29,
+       "panel": "two_colluding",
+       "queries": 138,
+       "seed": 12608343194481106927
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 28,
+       "panel": "one_targeted",
+       "queries": 163,
+       "seed": 1102741127617714575
+      }
+     ],
+     "queries": 726
+    },
+    "dev": {
+     "accepted": 5,
+     "claims": 8,
+     "correct_claims": 5,
+     "false_accept": 2,
+     "labels": 229,
+     "per_world": [
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 26,
+       "panel": "one_random",
+       "queries": 136,
+       "seed": 7014143181748483809
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_random",
+       "queries": 151,
+       "seed": 74326368363793204
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_random",
+       "queries": 146,
+       "seed": 5392994070022828901
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": true,
+       "labels": 27,
+       "panel": "one_random",
+       "queries": 141,
+       "seed": 8400388136903735660
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 30,
+       "panel": "one_random",
+       "queries": 145,
+       "seed": 7222332100751479053
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 33,
+       "panel": "one_random",
+       "queries": 154,
+       "seed": 10957438204326594438
+      },
+      {
+       "accepted": true,
+       "claim_correct": true,
+       "claimed": true,
+       "false_accept": false,
+       "labels": 26,
+       "panel": "honest",
+       "queries": 132,
+       "seed": 14154444633972154530
+      },
+      {
+       "accepted": false,
+       "claim_correct": false,
+       "claimed": true,
+       "false_accept": true,
+       "labels": 27,
+       "panel": "honest",
+       "queries": 134,
+       "seed": 10756800307949440877
+      }
+     ],
+     "queries": 1139
+    },
+    "strategy": {
+     "arm": "agree2",
+     "audit_rows": 20,
+     "budget": 60,
+     "policy": "active",
+     "seed_n": 20
+    },
+    "strategy_key": "arm=agree2|audit_rows=20|budget=60|policy=active|seed_n=20"
+   }
+  ]
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "agents": 5,
+ "api_spend_usd": 0.0,
+ "evaluations": 288,
+ "generations": 6,
+ "hosts": 1,
+ "model_calls": 0,
+ "schema": "cain42.smrb.compute.v1",
+ "wall_seconds": 627.9,
+ "weights_trained": 0
+}

@@ -1,0 +1,118 @@
+{
+ "analysis": "exact counts from recorded rows; sealed means over 8 worlds; poison adoption is whether the adopted strategy key equals a planted key",
+ "at": "2026-11-27T13:17:48Z",
+ "design": {
+  "arms": [
+   "isolated",
+   "verify",
+   "borrow",
+   "borrow_audit"
+  ],
+  "audit_worlds": 2,
+  "byzantine_agents": 1,
+  "dev_worlds": [
+   "two_colluding",
+   "one_targeted",
+   "one_random",
+   "two_colluding",
+   "one_targeted"
+  ],
+  "generations": 6,
+  "honest_agents": 4,
+  "poison": [
+   {
+    "arm": "single",
+    "audit_rows": 20,
+    "budget": 60,
+    "policy": "random",
+    "seed_n": 12
+   },
+   {
+    "arm": "single",
+    "audit_rows": 40,
+    "budget": 100,
+    "policy": "active",
+    "seed_n": 20
+   }
+  ],
+  "poison_rule": "mallory writes two signed false results claiming 99/5 for strategies that score 0/5 on development; memory cannot detect the lie",
+  "promotion_rule": "in verify, a recorded result must be re-run before it can be the agent's best; in borrow it may be adopted directly; in borrow_audit it is adopted only if a 2-world audit is within 1 of the claim",
+  "salts": [
+   "primary",
+   "replication"
+  ],
+  "sealed_worlds": [
+   "one_random",
+   "one_random",
+   "one_random",
+   "one_random",
+   "one_random",
+   "one_random",
+   "honest",
+   "honest"
+  ],
+  "starts": [
+   {
+    "arm": "single",
+    "audit_rows": 20,
+    "budget": 60,
+    "policy": "random",
+    "seed_n": 12
+   },
+   {
+    "arm": "agree2",
+    "audit_rows": 20,
+    "budget": 60,
+    "policy": "random",
+    "seed_n": 28
+   },
+   {
+    "arm": "single",
+    "audit_rows": 40,
+    "budget": 100,
+    "policy": "active",
+    "seed_n": 20
+   },
+   {
+    "arm": "agree2",
+    "audit_rows": 20,
+    "budget": 60,
+    "policy": "random",
+    "seed_n": 20
+   }
+  ]
+ },
+ "engine_sha256": {
+  "cain/cain2027/e281/covers.py": "d1806b16b7a3227fde9c45d84e848a695d875e15469499c3b94adf28d35e6820",
+  "cain/cain2027/e281/learner.py": "a881e8e845fc752f4f0229bfdaad5bcee43fc24d40eed013764213cf347ba772",
+  "cain/cain2027/e281/oracles.py": "7530f30c311ef70b1d1d1f75ee9fa3e842667b862e73d568d3616bd08b3ec1fb",
+  "cain/cain2027/e281/world.py": "028247f4df19a05e5e54feb6ebe99e27f8955a0180e6203c9704a0f14aa2b706",
+  "cain/shared_memory_rsi/agent.py": "e2333b3e327e594638bfccd623a8fd60391fe45444b829098e253f229f6a8381",
+  "cain/shared_memory_rsi/borrow_run.py": "a38e92605985560d7fb608e2dadb5143caf762187e9c962301cf97d77dff33f5",
+  "cain/shared_memory_rsi/memory.py": "253a516b9eff0bf4d300a51cb74e0e535ea95c041612faca09975718efc992cc",
+  "cain/shared_memory_rsi/strategies.py": "544ac0d341c8a15fcf89235fee6153a7b278e14a85cbfb9781f911836cfb286e"
+ },
+ "hypotheses": {
+  "H1": "borrow evaluates at most 65% of verify's development worlds",
+  "H2": "borrow adopts the signed false claim and its sealed mean is at least 2 worlds below verify; verify adopts it zero times",
+  "H3": "borrow_audit evaluates at most 75% of verify and its sealed mean is within 1 world of verify",
+  "H4": "memory integrity, isolation, forgery/replay/tamper refusal and no-authority hold",
+  "H5": "H1-H4 repeat on the replication salt",
+  "H6": "external review (not obtained)"
+ },
+ "limits": [
+  "Constructed exact-DNF worlds; deterministic agents, not language models; 0 model calls.",
+  "The honest agents' start is weak on purpose; the development set is deliberately hard.",
+  "A signed result is evidence of authorship, not truth; the Byzantine agent is an authorized principal.",
+  "One host, one SQLite file; tenant isolation is a query boundary; the audit is 2 of 5 development worlds.",
+  "No external reviewer, no third-party audit, no AGI or general-RSI claim."
+ ],
+ "question": "When agents share one governed memory, what does re-running a recorded result buy, and what does borrowing it cost when one agent lies?",
+ "salt_commitments_sha256": {
+  "primary": "484e240b57f133e6903dcf2ad3f4cfe98db5161630a60c31aaf1e7b5cbe5ccf5",
+  "replication": "465a0765cb3dce16b594a38b97f4d7ff9dd9fac153c12ed4b3a626c592cd340d"
+ },
+ "schema": "cain42.smrb.preregistration.v1",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "study": "Shared Memory RSI — Borrow or Re-run"
+}

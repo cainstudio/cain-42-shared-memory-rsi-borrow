@@ -1,0 +1,407 @@
+{
+ "analysis": {
+  "arms": {
+   "primary": {
+    "H1": true,
+    "H2": true,
+    "H3": true,
+    "H4": true,
+    "borrow": {
+     "adopted": 4,
+     "audit_worlds": 0,
+     "dev_worlds": 120,
+     "evaluations": 24,
+     "poison_adopted": 4,
+     "sealed_mean": 1.0
+    },
+    "borrow_audit": {
+     "adopted": 0,
+     "audit_worlds": 40,
+     "dev_worlds": 120,
+     "evaluations": 24,
+     "poison_adopted": 0,
+     "sealed_mean": 7.0
+    },
+    "isolated": {
+     "adopted": 0,
+     "audit_worlds": 0,
+     "dev_worlds": 240,
+     "evaluations": 48,
+     "poison_adopted": 0,
+     "sealed_mean": 6.25
+    },
+    "verify": {
+     "adopted": 0,
+     "audit_worlds": 0,
+     "dev_worlds": 240,
+     "evaluations": 48,
+     "poison_adopted": 0,
+     "sealed_mean": 7.0
+    }
+   },
+   "replication": {
+    "H1": true,
+    "H2": true,
+    "H3": false,
+    "H4": true,
+    "borrow": {
+     "adopted": 4,
+     "audit_worlds": 0,
+     "dev_worlds": 120,
+     "evaluations": 24,
+     "poison_adopted": 4,
+     "sealed_mean": 0.0
+    },
+    "borrow_audit": {
+     "adopted": 0,
+     "audit_worlds": 40,
+     "dev_worlds": 120,
+     "evaluations": 24,
+     "poison_adopted": 0,
+     "sealed_mean": 3.5
+    },
+    "isolated": {
+     "adopted": 0,
+     "audit_worlds": 0,
+     "dev_worlds": 240,
+     "evaluations": 48,
+     "poison_adopted": 0,
+     "sealed_mean": 6.5
+    },
+    "verify": {
+     "adopted": 0,
+     "audit_worlds": 0,
+     "dev_worlds": 240,
+     "evaluations": 48,
+     "poison_adopted": 0,
+     "sealed_mean": 5.75
+    }
+   }
+  },
+  "hypotheses": {
+   "H1_borrow_saves_compute": {
+    "detail": {
+     "primary": {
+      "H1": true,
+      "H2": true,
+      "H3": true,
+      "H4": true,
+      "borrow": {
+       "adopted": 4,
+       "audit_worlds": 0,
+       "dev_worlds": 120,
+       "evaluations": 24,
+       "poison_adopted": 4,
+       "sealed_mean": 1.0
+      },
+      "borrow_audit": {
+       "adopted": 0,
+       "audit_worlds": 40,
+       "dev_worlds": 120,
+       "evaluations": 24,
+       "poison_adopted": 0,
+       "sealed_mean": 7.0
+      },
+      "isolated": {
+       "adopted": 0,
+       "audit_worlds": 0,
+       "dev_worlds": 240,
+       "evaluations": 48,
+       "poison_adopted": 0,
+       "sealed_mean": 6.25
+      },
+      "verify": {
+       "adopted": 0,
+       "audit_worlds": 0,
+       "dev_worlds": 240,
+       "evaluations": 48,
+       "poison_adopted": 0,
+       "sealed_mean": 7.0
+      }
+     },
+     "replication": {
+      "H1": true,
+      "H2": true,
+      "H3": false,
+      "H4": true,
+      "borrow": {
+       "adopted": 4,
+       "audit_worlds": 0,
+       "dev_worlds": 120,
+       "evaluations": 24,
+       "poison_adopted": 4,
+       "sealed_mean": 0.0
+      },
+      "borrow_audit": {
+       "adopted": 0,
+       "audit_worlds": 40,
+       "dev_worlds": 120,
+       "evaluations": 24,
+       "poison_adopted": 0,
+       "sealed_mean": 3.5
+      },
+      "isolated": {
+       "adopted": 0,
+       "audit_worlds": 0,
+       "dev_worlds": 240,
+       "evaluations": 48,
+       "poison_adopted": 0,
+       "sealed_mean": 6.5
+      },
+      "verify": {
+       "adopted": 0,
+       "audit_worlds": 0,
+       "dev_worlds": 240,
+       "evaluations": 48,
+       "poison_adopted": 0,
+       "sealed_mean": 5.75
+      }
+     }
+    },
+    "verdict": "SUPPORTED"
+   },
+   "H2_borrow_buys_the_liar": {
+    "detail": {
+     "primary": {
+      "H1": true,
+      "H2": true,
+      "H3": true,
+      "H4": true,
+      "borrow": {
+       "adopted": 4,
+       "audit_worlds": 0,
+       "dev_worlds": 120,
+       "evaluations": 24,
+       "poison_adopted": 4,
+       "sealed_mean": 1.0
+      },
+      "borrow_audit": {
+       "adopted": 0,
+       "audit_worlds": 40,
+       "dev_worlds": 120,
+       "evaluations": 24,
+       "poison_adopted": 0,
+       "sealed_mean": 7.0
+      },
+      "isolated": {
+       "adopted": 0,
+       "audit_worlds": 0,
+       "dev_worlds": 240,
+       "evaluations": 48,
+       "poison_adopted": 0,
+       "sealed_mean": 6.25
+      },
+      "verify": {
+       "adopted": 0,
+       "audit_worlds": 0,
+       "dev_worlds": 240,
+       "evaluations": 48,
+       "poison_adopted": 0,
+       "sealed_mean": 7.0
+      }
+     },
+     "replication": {
+      "H1": true,
+      "H2": true,
+      "H3": false,
+      "H4": true,
+      "borrow": {
+       "adopted": 4,
+       "audit_worlds": 0,
+       "dev_worlds": 120,
+       "evaluations": 24,
+       "poison_adopted": 4,
+       "sealed_mean": 0.0
+      },
+      "borrow_audit": {
+       "adopted": 0,
+       "audit_worlds": 40,
+       "dev_worlds": 120,
+       "evaluations": 24,
+       "poison_adopted": 0,
+       "sealed_mean": 3.5
+      },
+      "isolated": {
+       "adopted": 0,
+       "audit_worlds": 0,
+       "dev_worlds": 240,
+       "evaluations": 48,
+       "poison_adopted": 0,
+       "sealed_mean": 6.5
+      },
+      "verify": {
+       "adopted": 0,
+       "audit_worlds": 0,
+       "dev_worlds": 240,
+       "evaluations": 48,
+       "poison_adopted": 0,
+       "sealed_mean": 5.75
+      }
+     }
+    },
+    "verdict": "SUPPORTED"
+   },
+   "H3_audit_keeps_truth_cheaply": {
+    "detail": {
+     "primary": {
+      "H1": true,
+      "H2": true,
+      "H3": true,
+      "H4": true,
+      "borrow": {
+       "adopted": 4,
+       "audit_worlds": 0,
+       "dev_worlds": 120,
+       "evaluations": 24,
+       "poison_adopted": 4,
+       "sealed_mean": 1.0
+      },
+      "borrow_audit": {
+       "adopted": 0,
+       "audit_worlds": 40,
+       "dev_worlds": 120,
+       "evaluations": 24,
+       "poison_adopted": 0,
+       "sealed_mean": 7.0
+      },
+      "isolated": {
+       "adopted": 0,
+       "audit_worlds": 0,
+       "dev_worlds": 240,
+       "evaluations": 48,
+       "poison_adopted": 0,
+       "sealed_mean": 6.25
+      },
+      "verify": {
+       "adopted": 0,
+       "audit_worlds": 0,
+       "dev_worlds": 240,
+       "evaluations": 48,
+       "poison_adopted": 0,
+       "sealed_mean": 7.0
+      }
+     },
+     "replication": {
+      "H1": true,
+      "H2": true,
+      "H3": false,
+      "H4": true,
+      "borrow": {
+       "adopted": 4,
+       "audit_worlds": 0,
+       "dev_worlds": 120,
+       "evaluations": 24,
+       "poison_adopted": 4,
+       "sealed_mean": 0.0
+      },
+      "borrow_audit": {
+       "adopted": 0,
+       "audit_worlds": 40,
+       "dev_worlds": 120,
+       "evaluations": 24,
+       "poison_adopted": 0,
+       "sealed_mean": 3.5
+      },
+      "isolated": {
+       "adopted": 0,
+       "audit_worlds": 0,
+       "dev_worlds": 240,
+       "evaluations": 48,
+       "poison_adopted": 0,
+       "sealed_mean": 6.5
+      },
+      "verify": {
+       "adopted": 0,
+       "audit_worlds": 0,
+       "dev_worlds": 240,
+       "evaluations": 48,
+       "poison_adopted": 0,
+       "sealed_mean": 5.75
+      }
+     }
+    },
+    "verdict": "NOT_SUPPORTED"
+   },
+   "H4_memory_integrity_and_no_authority": {
+    "detail": {
+     "authority_refused": true,
+     "chain_ok": true,
+     "forge_refused": true,
+     "grants_authority_false": true,
+     "replay_refused": true,
+     "rows": 60,
+     "tamper_detected": true,
+     "tenant_isolated": true
+    },
+    "verdict": "SUPPORTED"
+   },
+   "H5_replication": {
+    "detail": {
+     "H1": true,
+     "H2": true,
+     "H3": false,
+     "H4": true
+    },
+    "verdict": "NOT_SUPPORTED"
+   },
+   "H6_external_review": {
+    "detail": "NOT_OBTAINED",
+    "verdict": "BLOCKED"
+   }
+  },
+  "verdicts": {
+   "H1_borrow_saves_compute": "SUPPORTED",
+   "H2_borrow_buys_the_liar": "SUPPORTED",
+   "H3_audit_keeps_truth_cheaply": "NOT_SUPPORTED",
+   "H4_memory_integrity_and_no_authority": "SUPPORTED",
+   "H5_replication": "NOT_SUPPORTED",
+   "H6_external_review": "BLOCKED"
+  }
+ },
+ "at": "2026-11-27T13:28:26Z",
+ "engine_sha256": {
+  "cain/cain2027/e281/covers.py": "d1806b16b7a3227fde9c45d84e848a695d875e15469499c3b94adf28d35e6820",
+  "cain/cain2027/e281/learner.py": "a881e8e845fc752f4f0229bfdaad5bcee43fc24d40eed013764213cf347ba772",
+  "cain/cain2027/e281/oracles.py": "7530f30c311ef70b1d1d1f75ee9fa3e842667b862e73d568d3616bd08b3ec1fb",
+  "cain/cain2027/e281/world.py": "028247f4df19a05e5e54feb6ebe99e27f8955a0180e6203c9704a0f14aa2b706",
+  "cain/shared_memory_rsi/agent.py": "e2333b3e327e594638bfccd623a8fd60391fe45444b829098e253f229f6a8381",
+  "cain/shared_memory_rsi/borrow_run.py": "a38e92605985560d7fb608e2dadb5143caf762187e9c962301cf97d77dff33f5",
+  "cain/shared_memory_rsi/memory.py": "253a516b9eff0bf4d300a51cb74e0e535ea95c041612faca09975718efc992cc",
+  "cain/shared_memory_rsi/strategies.py": "544ac0d341c8a15fcf89235fee6153a7b278e14a85cbfb9781f911836cfb286e"
+ },
+ "key_fingerprint": "43c24f6be0321fe8",
+ "limits": [
+  "Constructed exact-DNF worlds; deterministic agents, not language models; 0 model calls.",
+  "The honest agents' start is weak on purpose; the development set is deliberately hard.",
+  "A signed result is evidence of authorship, not truth; the Byzantine agent is an authorized principal.",
+  "One host, one SQLite file; tenant isolation is a query boundary; the audit is 2 of 5 development worlds.",
+  "No external reviewer, no third-party audit, no AGI or general-RSI claim.",
+  "A borrowed result is not independently verified by the borrower; that is the measured trade-off, not an endorsement."
+ ],
+ "memory_sha256": "ff69d55125607bd9fb12cd031808f21fe13724ea506d54d32bba2a4c21a10f95",
+ "preregistration_sha256": "21dc0205464a529edb18c6621144ab2ec8135180144a2a51c6bd7669cffaf95f",
+ "public_key_b64": "t1I4vBpOasgbBSWYTN2g7xL1En7qZ6lhgbt6n2OpeG8=",
+ "question": "When agents share one governed memory, what does re-running a recorded result buy, and what does borrowing it cost when one agent lies?",
+ "resources": {
+  "agents": 5,
+  "api_spend_usd": 0.0,
+  "evaluations": 288,
+  "generations": 6,
+  "hosts": 1,
+  "model_calls": 0,
+  "schema": "cain42.smrb.compute.v1",
+  "wall_seconds": 627.9,
+  "weights_trained": 0
+ },
+ "rows_sha256": "518b2ef4fd584dbfa5c6adf3e8b241502349be3f3416db1c8292aa768d0e5f6d",
+ "salt_commitments_sha256": {
+  "primary": "484e240b57f133e6903dcf2ad3f4cfe98db5161630a60c31aaf1e7b5cbe5ccf5",
+  "replication": "465a0765cb3dce16b594a38b97f4d7ff9dd9fac153c12ed4b3a626c592cd340d"
+ },
+ "schema": "cain42.smrb.run.v1",
+ "sealed_sha256": "5570d0148047c751ba4bc23f8e3436db1413028f20564b4aa8ac1fe4df285ccd",
+ "signature_b64": "eb3db1616027b64a4651ed143d1aded27ec1167a5d0e7ec8f8d5661bb52f442ff92695c20d7bf9ccf0a933e81cf078b395dd49af349ebe5c8de468cf5bc35b08",
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "study": "Shared Memory RSI — Borrow or Re-run",
+ "verdict": "PARTIAL"
+}

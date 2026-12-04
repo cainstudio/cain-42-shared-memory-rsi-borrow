@@ -1,0 +1,22 @@
+{
+ "schema": "cain42.smrb.publication.v1",
+ "study": "Shared Memory RSI \u2014 Borrow or Re-run",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "published_at": "2026-11-27T13:33:55Z",
+ "verdict": "PARTIAL",
+ "merkle_root": "0326850615cb6c4528415dd6033406dcaeeccaccb92a0de3f44d72f2e5ade886",
+ "seal": "OMEGA-000000568",
+ "seal_verdict": "ALLOWED",
+ "verifier": "verify_smrb_offline.py",
+ "verifier_checks": "18/18",
+ "tamper": "7/7 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "Constructed exact-DNF worlds; deterministic agents, not language models; 0 model calls.",
+  "The honest agents' start is weak on purpose; the development set is deliberately hard.",
+  "A signed result is evidence of authorship, not truth; the Byzantine agent is an authorized principal.",
+  "One host, one SQLite file; tenant isolation is a query boundary; the audit is 2 of 5 development worlds.",
+  "No external reviewer, no third-party audit, no AGI or general-RSI claim.",
+  "A borrowed result is not independently verified by the borrower; that is the measured trade-off, not an endorsement."
+ ]
+}

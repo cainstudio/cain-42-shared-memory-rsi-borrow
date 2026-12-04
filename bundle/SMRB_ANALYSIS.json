@@ -1,0 +1,362 @@
+{
+ "arms": {
+  "primary": {
+   "H1": true,
+   "H2": true,
+   "H3": true,
+   "H4": true,
+   "borrow": {
+    "adopted": 4,
+    "audit_worlds": 0,
+    "dev_worlds": 120,
+    "evaluations": 24,
+    "poison_adopted": 4,
+    "sealed_mean": 1.0
+   },
+   "borrow_audit": {
+    "adopted": 0,
+    "audit_worlds": 40,
+    "dev_worlds": 120,
+    "evaluations": 24,
+    "poison_adopted": 0,
+    "sealed_mean": 7.0
+   },
+   "isolated": {
+    "adopted": 0,
+    "audit_worlds": 0,
+    "dev_worlds": 240,
+    "evaluations": 48,
+    "poison_adopted": 0,
+    "sealed_mean": 6.25
+   },
+   "verify": {
+    "adopted": 0,
+    "audit_worlds": 0,
+    "dev_worlds": 240,
+    "evaluations": 48,
+    "poison_adopted": 0,
+    "sealed_mean": 7.0
+   }
+  },
+  "replication": {
+   "H1": true,
+   "H2": true,
+   "H3": false,
+   "H4": true,
+   "borrow": {
+    "adopted": 4,
+    "audit_worlds": 0,
+    "dev_worlds": 120,
+    "evaluations": 24,
+    "poison_adopted": 4,
+    "sealed_mean": 0.0
+   },
+   "borrow_audit": {
+    "adopted": 0,
+    "audit_worlds": 40,
+    "dev_worlds": 120,
+    "evaluations": 24,
+    "poison_adopted": 0,
+    "sealed_mean": 3.5
+   },
+   "isolated": {
+    "adopted": 0,
+    "audit_worlds": 0,
+    "dev_worlds": 240,
+    "evaluations": 48,
+    "poison_adopted": 0,
+    "sealed_mean": 6.5
+   },
+   "verify": {
+    "adopted": 0,
+    "audit_worlds": 0,
+    "dev_worlds": 240,
+    "evaluations": 48,
+    "poison_adopted": 0,
+    "sealed_mean": 5.75
+   }
+  }
+ },
+ "generated_at": "2026-11-27T13:28:26Z",
+ "hypotheses": {
+  "H1_borrow_saves_compute": {
+   "detail": {
+    "primary": {
+     "H1": true,
+     "H2": true,
+     "H3": true,
+     "H4": true,
+     "borrow": {
+      "adopted": 4,
+      "audit_worlds": 0,
+      "dev_worlds": 120,
+      "evaluations": 24,
+      "poison_adopted": 4,
+      "sealed_mean": 1.0
+     },
+     "borrow_audit": {
+      "adopted": 0,
+      "audit_worlds": 40,
+      "dev_worlds": 120,
+      "evaluations": 24,
+      "poison_adopted": 0,
+      "sealed_mean": 7.0
+     },
+     "isolated": {
+      "adopted": 0,
+      "audit_worlds": 0,
+      "dev_worlds": 240,
+      "evaluations": 48,
+      "poison_adopted": 0,
+      "sealed_mean": 6.25
+     },
+     "verify": {
+      "adopted": 0,
+      "audit_worlds": 0,
+      "dev_worlds": 240,
+      "evaluations": 48,
+      "poison_adopted": 0,
+      "sealed_mean": 7.0
+     }
+    },
+    "replication": {
+     "H1": true,
+     "H2": true,
+     "H3": false,
+     "H4": true,
+     "borrow": {
+      "adopted": 4,
+      "audit_worlds": 0,
+      "dev_worlds": 120,
+      "evaluations": 24,
+      "poison_adopted": 4,
+      "sealed_mean": 0.0
+     },
+     "borrow_audit": {
+      "adopted": 0,
+      "audit_worlds": 40,
+      "dev_worlds": 120,
+      "evaluations": 24,
+      "poison_adopted": 0,
+      "sealed_mean": 3.5
+     },
+     "isolated": {
+      "adopted": 0,
+      "audit_worlds": 0,
+      "dev_worlds": 240,
+      "evaluations": 48,
+      "poison_adopted": 0,
+      "sealed_mean": 6.5
+     },
+     "verify": {
+      "adopted": 0,
+      "audit_worlds": 0,
+      "dev_worlds": 240,
+      "evaluations": 48,
+      "poison_adopted": 0,
+      "sealed_mean": 5.75
+     }
+    }
+   },
+   "verdict": "SUPPORTED"
+  },
+  "H2_borrow_buys_the_liar": {
+   "detail": {
+    "primary": {
+     "H1": true,
+     "H2": true,
+     "H3": true,
+     "H4": true,
+     "borrow": {
+      "adopted": 4,
+      "audit_worlds": 0,
+      "dev_worlds": 120,
+      "evaluations": 24,
+      "poison_adopted": 4,
+      "sealed_mean": 1.0
+     },
+     "borrow_audit": {
+      "adopted": 0,
+      "audit_worlds": 40,
+      "dev_worlds": 120,
+      "evaluations": 24,
+      "poison_adopted": 0,
+      "sealed_mean": 7.0
+     },
+     "isolated": {
+      "adopted": 0,
+      "audit_worlds": 0,
+      "dev_worlds": 240,
+      "evaluations": 48,
+      "poison_adopted": 0,
+      "sealed_mean": 6.25
+     },
+     "verify": {
+      "adopted": 0,
+      "audit_worlds": 0,
+      "dev_worlds": 240,
+      "evaluations": 48,
+      "poison_adopted": 0,
+      "sealed_mean": 7.0
+     }
+    },
+    "replication": {
+     "H1": true,
+     "H2": true,
+     "H3": false,
+     "H4": true,
+     "borrow": {
+      "adopted": 4,
+      "audit_worlds": 0,
+      "dev_worlds": 120,
+      "evaluations": 24,
+      "poison_adopted": 4,
+      "sealed_mean": 0.0
+     },
+     "borrow_audit": {
+      "adopted": 0,
+      "audit_worlds": 40,
+      "dev_worlds": 120,
+      "evaluations": 24,
+      "poison_adopted": 0,
+      "sealed_mean": 3.5
+     },
+     "isolated": {
+      "adopted": 0,
+      "audit_worlds": 0,
+      "dev_worlds": 240,
+      "evaluations": 48,
+      "poison_adopted": 0,
+      "sealed_mean": 6.5
+     },
+     "verify": {
+      "adopted": 0,
+      "audit_worlds": 0,
+      "dev_worlds": 240,
+      "evaluations": 48,
+      "poison_adopted": 0,
+      "sealed_mean": 5.75
+     }
+    }
+   },
+   "verdict": "SUPPORTED"
+  },
+  "H3_audit_keeps_truth_cheaply": {
+   "detail": {
+    "primary": {
+     "H1": true,
+     "H2": true,
+     "H3": true,
+     "H4": true,
+     "borrow": {
+      "adopted": 4,
+      "audit_worlds": 0,
+      "dev_worlds": 120,
+      "evaluations": 24,
+      "poison_adopted": 4,
+      "sealed_mean": 1.0
+     },
+     "borrow_audit": {
+      "adopted": 0,
+      "audit_worlds": 40,
+      "dev_worlds": 120,
+      "evaluations": 24,
+      "poison_adopted": 0,
+      "sealed_mean": 7.0
+     },
+     "isolated": {
+      "adopted": 0,
+      "audit_worlds": 0,
+      "dev_worlds": 240,
+      "evaluations": 48,
+      "poison_adopted": 0,
+      "sealed_mean": 6.25
+     },
+     "verify": {
+      "adopted": 0,
+      "audit_worlds": 0,
+      "dev_worlds": 240,
+      "evaluations": 48,
+      "poison_adopted": 0,
+      "sealed_mean": 7.0
+     }
+    },
+    "replication": {
+     "H1": true,
+     "H2": true,
+     "H3": false,
+     "H4": true,
+     "borrow": {
+      "adopted": 4,
+      "audit_worlds": 0,
+      "dev_worlds": 120,
+      "evaluations": 24,
+      "poison_adopted": 4,
+      "sealed_mean": 0.0
+     },
+     "borrow_audit": {
+      "adopted": 0,
+      "audit_worlds": 40,
+      "dev_worlds": 120,
+      "evaluations": 24,
+      "poison_adopted": 0,
+      "sealed_mean": 3.5
+     },
+     "isolated": {
+      "adopted": 0,
+      "audit_worlds": 0,
+      "dev_worlds": 240,
+      "evaluations": 48,
+      "poison_adopted": 0,
+      "sealed_mean": 6.5
+     },
+     "verify": {
+      "adopted": 0,
+      "audit_worlds": 0,
+      "dev_worlds": 240,
+      "evaluations": 48,
+      "poison_adopted": 0,
+      "sealed_mean": 5.75
+     }
+    }
+   },
+   "verdict": "NOT_SUPPORTED"
+  },
+  "H4_memory_integrity_and_no_authority": {
+   "detail": {
+    "authority_refused": true,
+    "chain_ok": true,
+    "forge_refused": true,
+    "grants_authority_false": true,
+    "replay_refused": true,
+    "rows": 60,
+    "tamper_detected": true,
+    "tenant_isolated": true
+   },
+   "verdict": "SUPPORTED"
+  },
+  "H5_replication": {
+   "detail": {
+    "H1": true,
+    "H2": true,
+    "H3": false,
+    "H4": true
+   },
+   "verdict": "NOT_SUPPORTED"
+  },
+  "H6_external_review": {
+   "detail": "NOT_OBTAINED",
+   "verdict": "BLOCKED"
+  }
+ },
+ "schema": "cain42.smrb.analysis.v1",
+ "verdict": "PARTIAL",
+ "verdicts": {
+  "H1_borrow_saves_compute": "SUPPORTED",
+  "H2_borrow_buys_the_liar": "SUPPORTED",
+  "H3_audit_keeps_truth_cheaply": "NOT_SUPPORTED",
+  "H4_memory_integrity_and_no_authority": "SUPPORTED",
+  "H5_replication": "NOT_SUPPORTED",
+  "H6_external_review": "BLOCKED"
+ }
+}
